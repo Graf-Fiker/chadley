@@ -44,18 +44,19 @@ And now here we are: Chadley got created.
 
 ## Themes:
 <img width="1920" height="1080" alt="themes" src="https://github.com/user-attachments/assets/e06b44ae-5b1b-469b-938f-30bc770e37bc" />
-Textual has inbuilt Themes but with Chadley you can bring your own themes matching your UX design, all in a small JSON file.
 
+_Textual has inbuilt Themes but with Chadley you can bring your own themes matching your UX design, all in a small JSON file._
+<p></p>
 
 ## Timeline:
 <img width="1920" height="1080" alt="2026-12-2720-47-43-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/d7c70744-8aea-42ce-98be-419941b9231f" />
 
 
-## List-View Screenshot:
-<img width="1920" height="1080" alt="listview" src="https://github.com/user-attachments/assets/e14f7eb2-6380-40e4-acea-0a1f31834394" />
+_The Timeline view is similar to the official Memos Web Apps UX but it has as default the ability collapse Memo cards, and you can edit or delete Memos, it's fully usuable with Keyboard or Mouse._
 
-## Calendar Screenshot:
-<img width="1592" height="959" alt="kalender" src="https://github.com/user-attachments/assets/18fe4e3f-0475-47e1-9a17-96dbabe8b3b9" />
+## Calendar:
+<img width="1920" height="1080" alt="2026-12-2722-32-25-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/43964073-8712-4009-8dd2-e286bfac7211" />
+_The Calendar view let you organize on which day int he Month you made a specific Memo, you can navigate trough it and also click on it to see all Memos made ont he specific date._
 
 ## Credits:
 
