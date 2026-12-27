@@ -47,8 +47,9 @@ And now here we are: Chadley got created.
 Textual has inbuilt Themes but with Chadley you can bring your own themes matching your UX design, all in a small JSON file.
 
 
-## Timeline Screenshot:
-<img width="1920" height="1080" alt="timeline" src="https://github.com/user-attachments/assets/740bc8ac-91e0-4cf2-b041-05c1eba3c93b" />
+## Timeline:
+<img width="1920" height="1080" alt="2026-12-2720-47-43-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/d7c70744-8aea-42ce-98be-419941b9231f" />
+
 
 ## List-View Screenshot:
 <img width="1920" height="1080" alt="listview" src="https://github.com/user-attachments/assets/e14f7eb2-6380-40e4-acea-0a1f31834394" />
