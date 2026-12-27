@@ -19,8 +19,8 @@ app. The web app is fine, but Chrome alone is chewing through like
 
 Around the same time, I started loving TUI apps like Lazydocker more and more, and I
 wanted to dip my toes further into Python. So I searched for a TUI toolkit
-I could use, found out about "Textual" and honestly, i'm a sucker for undderdogs this
-is why i picked Textual.
+I could use, found out about "Textual" and honestly, i kinda felt this UI Framework was
+made for me.
 
 And now here we are: Chadley got created.
 
