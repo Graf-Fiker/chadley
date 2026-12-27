@@ -47,7 +47,7 @@ And now here we are: Chadley got created.
 
 ## Themes:
 <img width="1920" height="1080" alt="themes" src="https://github.com/user-attachments/assets/e06b44ae-5b1b-469b-938f-30bc770e37bc" />
-Textual has inbuilt Themes but with Chadley you can bring your own themes matching your Desktop Enviroments design, all in a small JSON file.
+Textual has inbuilt Themes but with Chadley you can bring your own themes matching your UX design, all in a small JSON file.
 
 
 ## Timeline Screenshot:
