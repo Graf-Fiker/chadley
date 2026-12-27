@@ -1,6 +1,3 @@
-
-# chadley
-
 <img width="1920" height="1080" alt="chadleyadss" src="https://github.com/user-attachments/assets/9b9fd9a2-603d-4757-b780-5a723cabde46" />
 
 
