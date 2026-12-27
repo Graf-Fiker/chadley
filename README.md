@@ -45,6 +45,11 @@ And now here we are: Chadley got created.
 - German & English interface (i18n toggle)
 - Right-click context menus
 
+## Themes:
+<img width="1920" height="1080" alt="themes" src="https://github.com/user-attachments/assets/e06b44ae-5b1b-469b-938f-30bc770e37bc" />
+Textual has inbuilt Themes but with Chadley you can bring your own themes matching your DE design, all in a small JSON file.
+
+
 ## Timeline Screenshot:
 <img width="1920" height="1080" alt="timeline" src="https://github.com/user-attachments/assets/740bc8ac-91e0-4cf2-b041-05c1eba3c93b" />
 
