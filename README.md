@@ -1,6 +1,7 @@
+
 # chadley
 
-<img width="1920" height="1080" alt="chadleypromo" src="https://github.com/user-attachments/assets/808d7adc-c138-4163-8ccb-0e7f508adc9b" />
+<img width="1920" height="1080" alt="chadleyadss" src="https://github.com/user-attachments/assets/d0c41ab3-632e-4903-866e-ec332849d775" />
 
 ## Chadley – native Memos desktop client made with Textual + Python, coming soon
 
@@ -17,24 +18,31 @@ app. The web app is fine, but Chrome alone is chewing through like
 
 Around the same time, I started loving TUI apps like Lazydocker more and more, and I
 wanted to dip my toes further into Python. So I searched for a TUI toolkit
-I could use, found out about "Textual" and honestly, it's pretty good.
+I could use, found out about "Textual" and honestly, i'm a sucker for undderdogs this
+is why i picked Textual.
 
 And now here we are: Chadley got created.
 
 ## Features:
 
-- **200 MB RAM USE** Lightweight and responsive, 
-- Timeline-View and Memo Cards
-- Write and ManageNotes in your Self hosted Memos instance
-- Built-in calendar to browse and jump to notes by date
+- Lightweight & responsive (~200 MB RAM)
+- Timeline-View with Memo Cards
+- Write & manage notes in your self-hosted Memos instance
+- Built-in calendar to browse and jump to notes by date (keyboard & mouse)
+- Custom Themes — bring your own JSON theme or use the bundled ones (Everforest, Kanagawa, Ayu Mirage)
+- Theme contrast control — tune text intensity & light/dark variants live in settings
 - Distraction-free focus mode for writing
-- Three View Modes: Full height Cards | Expandable Cards | List View
-- Filter your timeline with #Tags
-- Checkbox support
-- **Privacy first** no tracking or anything
-- Fully keyboard-driven — but also Works with Mouse like a normal App
-- Files Attachments **(Not ready yet)**
-- German and English interface **(Not ready yet)**
+- Two view modes: full-height cards or a compact list
+- Filter your timeline with #tags and by date
+- Checkbox support — toggle tasks right in the card
+- Instant search overlay (`/`) — jumps straight to the matching note
+- Fully keyboard-driven, but also works with the mouse like a normal app
+- Privacy first: no tracking, no telemetry, talks only to your own instance
+### Roadmap
+
+- File attachments
+- German & English interface (i18n toggle)
+- Right-click context menus
 
 ## Timeline Screenshot:
 <img width="1920" height="1080" alt="timeline" src="https://github.com/user-attachments/assets/740bc8ac-91e0-4cf2-b041-05c1eba3c93b" />
@@ -47,7 +55,10 @@ And now here we are: Chadley got created.
 
 ## Credits:
 
-Chadley is a client for the awesome [Memos](https://github.com/usememos/memos) project — all credit for the Memos server itself goes to its developers. Thanks for building such a great self-hosted tool! 
+[Memos](https://github.com/usememos/memos) project — all credit for the Memos server itself goes to its developers. Thanks for building such a great self-hosted tool! 
+
+[Textual](https://github.com/Textualize) project — all credit for Textual itself goes to its developers. I do think TUI Apps have a space and Textual is my fav.
+
 
 ## License:
 
