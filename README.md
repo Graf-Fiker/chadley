@@ -1,7 +1,7 @@
 <img width="1920" height="1080" alt="chadleyadss" src="https://github.com/user-attachments/assets/9b9fd9a2-603d-4757-b780-5a723cabde46" />
 
 
-## Chadley – native Memos desktop client made with Textual + Python, coming soon
+## Chadley – native Memos desktop client made with Textual + Python, coming 2027
 
 ## Why Chadley?
 
