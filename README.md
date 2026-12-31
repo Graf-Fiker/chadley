@@ -66,7 +66,16 @@ _The Calendar view let you organize on which day int he Month you made a specifi
 
 
 ## License:
+This MIT License applies strictly to the source code in this repository.
+It does NOT apply to any artwork, images, logos, icons, screenshots,
+or other visual/audio assets located in the `assets/` directory.
+Assets embedded elsewhere in the codebase (e.g. inlined in source files)
+are excluded from this license likewise.
 
-Chadley is licensed under the [MIT License](https://github.com/Graf-Fiker/chadley/blob/main/LICENSE). 
+Redistribution of modified or derived versions ("forks") must remove
+or replace these assets; they may not be redistributed as part of a fork.
+See `assets/LICENSE-ASSETS.md` for details.
+
+[MIT License](https://github.com/Graf-Fiker/chadley/blob/main/LICENSE). 
 
 
