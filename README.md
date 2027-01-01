@@ -55,8 +55,12 @@ _Textual has inbuilt Themes but with Chadley you can bring your own themes match
 _The Timeline view is similar to the official Memos Web Apps UX but it has as default the ability collapse Memo cards, and you can edit or delete Memos, it's fully usuable with Keyboard or Mouse._
 
 ## Calendar:
-<img width="1920" height="1080" alt="2026-12-2722-32-25-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/43964073-8712-4009-8dd2-e286bfac7211" />
-_The Calendar view let you organize on which day int he Month you made a specific Memo, you can navigate trough it and also click on it to see all Memos made ont he specific date._
+<img width="1920" height="1080" alt="2026-12-2722-32-25-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/43964073-8712-4009-8dd2-e286bfac7211" /><br>
+*The Calendar view let you organize on which day int he Month you made a specific Memo, you can navigate trough it and also click on it to see all Memos made ont he specific date.*
+
+## Markdown Editor
+<img width="1614" height="939" alt="Bildschirmfoto_20270101_192545" src="https://github.com/user-attachments/assets/5e0eb059-1319-4651-9ce3-6218abdab2aa" /><br>
+*A modern sleek markdown editor with a Sidebar for markdown comamnds.*
 
 ## Credits:
 
