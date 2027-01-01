@@ -60,9 +60,17 @@ _The Calendar view let you organize on which day int he Month you made a specifi
 
 ## Credits:
 
-[Memos](https://github.com/usememos/memos) project — all credit for the Memos server itself goes to its developers. Thanks for building such a great self-hosted tool! 
+Steven (@boojack) & usememos [Memos](https://github.com/usememos/memos)
+<br>
+Tom Christie & Encode (HTTPX)
+<br>
+Will McGugan & Textualize [Textual](https://github.com/Textualize)
+<br>
+Guido van Rossum & PSF (Python)
+<br>
+Zeenaz — Pixel-Katze im Splash (CC0) [Zeenaz Itch.io](https://zeenaz.itch.io)
+<br>
 
-[Textual](https://github.com/Textualize) project — all credit for Textual itself goes to its developers. I do think TUI Apps have a space and Textual is my fav.
 
 
 ## License:
