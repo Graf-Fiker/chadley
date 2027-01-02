@@ -60,7 +60,7 @@ _The Timeline view is similar to the official Memos Web Apps UX but it has as de
 
 ## Markdown Editor
 <img width="1614" height="939" alt="Bildschirmfoto_20270101_192545" src="https://github.com/user-attachments/assets/5e0eb059-1319-4651-9ce3-6218abdab2aa" /><br>
-*A modern sleek markdown editor with a Sidebar for markdown comamnds.*
+*A modern sleek markdown editor with a Sidebar for markdown commands.*
 
 ## Credits:
 
